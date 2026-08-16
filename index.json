@@ -1,8 +1,33 @@
 {
   "name": "Hayami",
   "badgeLabel": "HAY",
+  "signingKey": "08a0d0ce7db4315308638c98a5ccd070661ab23945e064c3aadb99fd41d9b8af",
   "contact": {
     "website": "https://github.com/mFontecchio/extensions"
   },
-  "extensionList": {}
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Mangago",
+        "packageName": "eu.kanade.tachiyomi.extension.en.mangago",
+        "resources": {
+          "apkUrl": "https://github.com/mFontecchio/extensions/releases/download/3dc244e/tachiyomi-en.mangago-v1.6.38.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/mFontecchio/extensions-source@personal/src/en/mangago/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/mFontecchio/extensions/releases/download/3dc244e/tachiyomi-en.mangago-v1.6.38.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "38",
+        "versionName": "1.6.38",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2470059397662084186",
+            "name": "Mangago",
+            "language": "en",
+            "homeUrl": "https://www.mangago.me"
+          }
+        ]
+      }
+    ]
+  }
 }

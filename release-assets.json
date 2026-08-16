@@ -1,0 +1,12 @@
+{
+  "eu.kanade.tachiyomi.extension.en.mangago": {
+    "apk": {
+      "name": "tachiyomi-en.mangago-v1.6.38.apk",
+      "sha256": "af507ef55ee6b8927297b026552c6d166cab3866a524e66555a3907c2e9692ea"
+    },
+    "jar": {
+      "name": "tachiyomi-en.mangago-v1.6.38.jar",
+      "sha256": "30b2d17f9077a9bdad9b182f4cfd045a6779ac0afd5c2beed5c609da7b97c1e3"
+    }
+  }
+}
