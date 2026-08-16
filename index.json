@@ -8,6 +8,63 @@
   "extensionList": {
     "extensions": [
       {
+        "name": "MangaPark",
+        "packageName": "eu.kanade.tachiyomi.extension.all.mangapark",
+        "resources": {
+          "apkUrl": "https://github.com/mFontecchio/extensions/releases/download/9af36ee/tachiyomi-all.mangapark-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/mFontecchio/extensions-source@personal/src/all/mangapark/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/mFontecchio/extensions/releases/download/9af36ee/tachiyomi-all.mangapark-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "1",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6259531251211001503",
+            "name": "MangaPark",
+            "language": "en",
+            "homeUrl": "https://mangapark.cc"
+          },
+          {
+            "id": "1200510546347021050",
+            "name": "MangaPark",
+            "language": "es",
+            "homeUrl": "https://mangapark.cc"
+          },
+          {
+            "id": "2471569061495476445",
+            "name": "MangaPark",
+            "language": "es-419",
+            "homeUrl": "https://mangapark.cc"
+          },
+          {
+            "id": "4804610850559715962",
+            "name": "MangaPark",
+            "language": "fr",
+            "homeUrl": "https://mangapark.cc"
+          },
+          {
+            "id": "2121191343712493170",
+            "name": "MangaPark",
+            "language": "ja",
+            "homeUrl": "https://mangapark.cc"
+          },
+          {
+            "id": "4940400138596571501",
+            "name": "MangaPark",
+            "language": "pt",
+            "homeUrl": "https://mangapark.cc"
+          },
+          {
+            "id": "1564765117849757130",
+            "name": "MangaPark",
+            "language": "pt-BR",
+            "homeUrl": "https://mangapark.cc"
+          }
+        ]
+      },
+      {
         "name": "Mangago",
         "packageName": "eu.kanade.tachiyomi.extension.en.mangago",
         "resources": {

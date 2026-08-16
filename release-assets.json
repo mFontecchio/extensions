@@ -1,4 +1,14 @@
 {
+  "eu.kanade.tachiyomi.extension.all.mangapark": {
+    "apk": {
+      "name": "tachiyomi-all.mangapark-v1.6.1.apk",
+      "sha256": "f77cab648c715f119059dbffa297ba3eac76d84c9b2f78be66c3f0f2159c6ab5"
+    },
+    "jar": {
+      "name": "tachiyomi-all.mangapark-v1.6.1.jar",
+      "sha256": "5d970aeac4cafa325099c8d6f4da7119410b0fbca3da4401b28540ff8e91e64e"
+    }
+  },
   "eu.kanade.tachiyomi.extension.en.mangago": {
     "apk": {
       "name": "tachiyomi-en.mangago-v1.6.38.apk",
